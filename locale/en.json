@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "ChatGPT Web",
+    "description": "Adds a left-sidebar entry that opens the native ChatGPT web app in DSH's in-app browser panel.",
+    "detail": "docs/DETAIL.md"
+  }
+}
